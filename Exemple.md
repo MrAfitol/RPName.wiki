@@ -1,3 +1,5 @@
+`Scientist` - The type of role to which the rp-name will be set, the list of roles is [here](https://github.com/MrAfitol/RPName/wiki/RoleType). (A role can only be one of its kind, if you have 2 of the same role type in the list it will cause an error)
+
 `%HumanName%` - Random name specified in configs in parameter `human_name`
 
 `%NickName%` - The player's name, for example if the player's name is `Name` then this tag will be replaced by `Name`
